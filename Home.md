@@ -6,6 +6,8 @@ Build and Installation instructions:
 
 1. Rename `config_template.sh` to `<your_name>_config.sh` .
 
+1. Give yourself executing privileges: `chmod +x <your_name>_config.sh`
+
 1. In `<your_name>_config.sh`, change 
 `
 GM_DIR=<Absolute_Path_To_Project_Root>
