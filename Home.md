@@ -4,7 +4,7 @@ Build and Installation instructions:
 
 1. Clone or download this repository using the Github instructions on the home page.
 
-1. Rename `config_template.sh` to `<your_name>_config.sh` .
+1. Rename `config_template.sh` in the `aux` directory to `<your_name>_config.sh` .
 
 1. Give yourself executing privileges: `chmod +x <your_name>_config.sh`
 
